@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: guestfs-tools 1.57.6\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
 "POT-Creation-Date: 2026-12-01 12:25+0000\n"
-"PO-Revision-Date: 2026-12-15 09:45+0000\n"
+"PO-Revision-Date: 2026-12-23 14:49+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/guestfs-tools-docs-master/lv/>\n"
@@ -3594,7 +3594,7 @@ msgid ""
 "first unlocked (using C<passwd -u>) then logins will use the given password."
 msgstr ""
 "Root konts ir bloķēts, bet kontam ir iestatīta parole.  Ja konts vispirms "
-"tiek atbloķēts (ar C<passwd -u>), pieteikšanās izmantos norādīto paroli."
+"tiek atbloķēts (ar C<passwd -u>), pierakstīšanās izmantos norādīto paroli."
 
 #. type: =item
 #: builder/virt-builder.pod:679
@@ -3645,7 +3645,7 @@ msgid ""
 "ways to manage passwords, see L<useradd(8)> for details."
 msgstr ""
 "Iepriekšējā komanda izveidos kontu C<rjones> bez paroles un piespiedīs "
-"lietotāju iestatīt paroli pirmajā pieteikšanās reizē.  Ir arī citi paroļu "
+"lietotāju iestatīt paroli pirmajā pierakstīšanās reizē.  Ir arī citi paroļu "
 "pārvaldības veidi; sīkāk skatiet L<useradd(8)>."
 
 #. type: =head2
@@ -3953,7 +3953,7 @@ msgid ""
 "guest, so they can login without supplying a password."
 msgstr ""
 "Opciju I<--ssh-inject> izmanto, lai viesa lietotājiem ievietotu ssh "
-"atslēgas, tā ka viņi var pieteikties bez paroles."
+"atslēgas, tā ka viņi var pierakstīties bez paroles."
 
 #. type: textblock
 #: builder/virt-builder.pod:815
@@ -6599,7 +6599,7 @@ msgstr ""
 #. type: textblock
 #: cat/virt-cat.pod:41
 msgid "Find out who is logged on inside a virtual machine:"
-msgstr "Noskaidrot, kas pieteicies virtuālajā mašīnā:"
+msgstr "Noskaidrot, kas pierakstījies virtuālajā mašīnā:"
 
 #. type: verbatim
 #: cat/virt-cat.pod:43
@@ -6616,7 +6616,7 @@ msgstr ""
 #. type: textblock
 #: cat/virt-cat.pod:46
 msgid "or who was logged on:"
-msgstr "vai kas bija pieteicies:"
+msgstr "vai kas bija pierakstījies:"
 
 #. type: verbatim
 #: cat/virt-cat.pod:48
@@ -8462,8 +8462,8 @@ msgid ""
 "Inject an ssh key so the given C<USER> will be able to log in over ssh "
 "without supplying a password.  The C<USER> must exist already in the guest."
 msgstr ""
-"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pieteikties caur ssh bez "
-"paroles.  C<USER> viesī jau jāeksistē."
+"Ievietot ssh atslēgu, lai norādītais C<USER> varētu pierakstīties caur ssh "
+"bez paroles.  C<USER> viesī jau jāeksistē."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:493
@@ -15247,7 +15247,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:51
 msgid "List all regular files with filenames ending in ‘.png’:"
-msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar ‘.png’:"
+msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar „.png”:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:53
@@ -18269,7 +18269,7 @@ msgid ""
 "There are several proprietary tools for resizing partitions.  We won't "
 "mention any here."
 msgstr ""
-"Nodalījumu izmēra maiņai ir vairāki patentēti rīki.  Šeit tos neminēsim."
+"Nodalījumu izmēra maiņai ir vairāki īpašnieka rīki.  Šeit tos neminēsim."
 
 #. type: textblock
 #: resize/virt-resize.pod:828
@@ -20747,9 +20747,9 @@ msgid ""
 "distros it is stored in a ramdisk and hence not part of the virtual "
 "machine’s disk, but it was stored on disk in older distros."
 msgstr ""
-"Šī datne fiksē, kas pašlaik pieteicies datorā.  Mūsdienu Linux distribūcijās "
-"tas tiek glabāts ramdisk un tāpēc nav virtuālās mašīnas diska daļa, taču "
-"vecākās distribūcijās tas tika glabāts diskā."
+"Šī datne fiksē, kas pašlaik pierakstījies datorā.  Mūsdienu Linux "
+"distribūcijās tas tiek glabāts ramdisk un tāpēc nav virtuālās mašīnas diska "
+"daļa, taču vecākās distribūcijās tas tika glabāts diskā."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:703
@@ -22300,7 +22300,7 @@ msgstr ""
 #. type: =head2
 #: win-reg/virt-win-reg.in:738
 msgid "RUNNING A BATCH SCRIPT WHEN A USER LOGS IN"
-msgstr "PAKETES SKRIPTA IZPILDE, KAD LIETOTĀJS PIESAKĀS"
+msgstr "PAKETES SKRIPTA IZPILDE, KAD LIETOTĀJS PIERAKSTĀS"
 
 #. type: textblock
 #: win-reg/virt-win-reg.in:740
@@ -22347,8 +22347,8 @@ msgid ""
 "time a user logs in, replace C<RunOnce> with C<Run>."
 msgstr ""
 "Šajā piemērā izmantojam atslēgu C<RunOnce>, kas nozīmē, ka skripts tiks "
-"izpildīts tieši vienreiz, kad pieteiksies pirmais lietotājs.  Ja vēlaties, "
-"lai tas tiktu izpildīts katru reizi, kad lietotājs piesakās, aizstājiet "
+"izpildīts tieši vienreiz, kad pierakstīsies pirmais lietotājs.  Ja vēlaties, "
+"lai tas tiktu izpildīts katru reizi, kad lietotājs pierakstās, aizstājiet "
 "C<RunOnce> ar C<Run>."
 
 #. type: textblock
